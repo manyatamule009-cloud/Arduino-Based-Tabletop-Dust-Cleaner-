@@ -1,2 +1,2 @@
 # Arduino-Based-Tabletop-Dust-Cleaner-
-An Arduino-based tabletop cleaning robot that uses IR sensors to detect obstacles and table edges. It automatically changes direction to avoid falling, while a sponge attached to the bot collects dust as it moves across the table.
+An Arduino-based tabletop dust cleaner designed to clean dust from table surfaces automatically. It uses IR sensors to detect obstacles and table edges, allowing the robot to change its direction and avoid falling. A motor driver controls the movement of the DC motors, while a sponge attached to the bot collects dust as it moves. This project aims to make everyday table cleaning easier and more efficient.
